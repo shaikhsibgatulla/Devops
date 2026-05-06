@@ -1,2 +1,2 @@
 # Devops
-This is repository having all notes. ,dara,codes.
+This is repository having all notes. ,data,codes.
